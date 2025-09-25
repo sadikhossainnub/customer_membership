@@ -1,0 +1,32 @@
+[
+ {
+  "doctype": "Custom Field",
+  "name": "Customer-membership_details",
+  "dt": "Customer",
+  "fieldname": "membership_details",
+  "fieldtype": "Section Break",
+  "label": "Membership Details",
+  "insert_after": "customer_details"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Customer-current_membership",
+  "dt": "Customer",
+  "fieldname": "current_membership",
+  "fieldtype": "Link",
+  "label": "Current Membership",
+  "options": "Customer Membership",
+  "read_only": 1,
+  "insert_after": "membership_details"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Customer-membership_status",
+  "dt": "Customer",
+  "fieldname": "membership_status",
+  "fieldtype": "Data",
+  "label": "Membership Status",
+  "read_only": 1,
+  "insert_after": "current_membership"
+ }
+]

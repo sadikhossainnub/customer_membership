@@ -1,0 +1,46 @@
+[
+ {
+  "doctype": "Membership Type",
+  "name": "Basic",
+  "membership_type_name": "Basic",
+  "description": "Basic membership with standard benefits",
+  "annual_fee": 1200,
+  "monthly_fee": 100,
+  "validity_period": 12,
+  "is_active": 1,
+  "benefits": [
+   {
+    "benefit_name": "Newsletter Access",
+    "description": "Monthly newsletter"
+   },
+   {
+    "benefit_name": "Basic Support", 
+    "description": "Email support"
+   }
+  ]
+ },
+ {
+  "doctype": "Membership Type",
+  "name": "Premium",
+  "membership_type_name": "Premium",
+  "description": "Premium membership with enhanced benefits",
+  "annual_fee": 3000,
+  "monthly_fee": 250,
+  "validity_period": 12,
+  "is_active": 1,
+  "benefits": [
+   {
+    "benefit_name": "Newsletter Access",
+    "description": "Monthly newsletter"
+   },
+   {
+    "benefit_name": "Priority Support",
+    "description": "Phone and email support"
+   },
+   {
+    "benefit_name": "Exclusive Events",
+    "description": "Access to member-only events"
+   }
+  ]
+ }
+]
